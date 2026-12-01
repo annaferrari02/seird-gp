@@ -1,0 +1,28 @@
+{
+  "scenario": "A",
+  "nome": "mobilita",
+  "formula vera": "β = c · exp(1.5 · work_lag7)",
+  "terminali veri": [
+    "work_lag7"
+  ],
+  "finestra": [
+    "2020-09-01",
+    "2021-01-31"
+  ],
+  "sigma_giorni": 4.0,
+  "livello β (dati veri)": 0.09588314087078054,
+  "β_cost (baseline costante sui dati sintetici)": 0.09039489536859743,
+  "E0 vero": 150.0,
+  "seed rumore": 0,
+  "oracolo train": 0.1357071243794563,
+  "oracolo test": 0.5307426223750171,
+  "oracolo E0": 103.16102716711028,
+  "oracolo, γ μ veri congelati train": 0.09690234907773104,
+  "oracolo, γ μ veri congelati test": 0.6129907423226921,
+  "oracolo, γ μ veri congelati E0": 142.08581847347804,
+  "oracolo, γ μ veri train": 0.09690234907773104,
+  "oracolo, γ μ veri test": 0.12347723311937711,
+  "oracolo, γ μ veri E0": 142.08581847347804,
+  "solo rumore train": 0.10382678410982872,
+  "solo rumore test": 0.20056905590932367
+}

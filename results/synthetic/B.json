@@ -1,0 +1,28 @@
+{
+  "scenario": "B",
+  "nome": "tempo",
+  "formula vera": "β = c · exp(−0.2 · t), t in mesi",
+  "terminali veri": [
+    "t"
+  ],
+  "finestra": [
+    "2020-09-01",
+    "2021-01-31"
+  ],
+  "sigma_giorni": 4.0,
+  "livello β (dati veri)": 0.09588314087078054,
+  "β_cost (baseline costante sui dati sintetici)": 0.0857133654442391,
+  "E0 vero": 150.0,
+  "seed rumore": 0,
+  "oracolo train": 0.11767580421531673,
+  "oracolo test": 0.4498637813083286,
+  "oracolo E0": 126.97096448195659,
+  "oracolo, γ μ veri congelati train": 0.08986984983988687,
+  "oracolo, γ μ veri congelati test": 0.46368467834313565,
+  "oracolo, γ μ veri congelati E0": 149.47875514699402,
+  "oracolo, γ μ veri train": 0.08986984983988687,
+  "oracolo, γ μ veri test": 0.1601852298687078,
+  "oracolo, γ μ veri E0": 149.47875514699402,
+  "solo rumore train": 0.08991824311394918,
+  "solo rumore test": 0.16480004520646474
+}

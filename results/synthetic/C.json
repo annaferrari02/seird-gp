@@ -1,0 +1,26 @@
+{
+  "scenario": "C",
+  "nome": "restrizioni",
+  "formula vera": "β = c · fattore del livello di restrizione (gradini)",
+  "terminali veri": [],
+  "finestra": [
+    "2020-09-01",
+    "2021-01-31"
+  ],
+  "sigma_giorni": 4.0,
+  "livello β (dati veri)": 0.09588314087078054,
+  "β_cost (baseline costante sui dati sintetici)": 0.08571903564893933,
+  "E0 vero": 150.0,
+  "seed rumore": 0,
+  "oracolo train": 0.13589884147147963,
+  "oracolo test": 0.4424872670873722,
+  "oracolo E0": 109.47781767204805,
+  "oracolo, γ μ veri congelati train": 0.07737581299462909,
+  "oracolo, γ μ veri congelati test": 0.623123131441893,
+  "oracolo, γ μ veri congelati E0": 148.64807033266717,
+  "oracolo, γ μ veri train": 0.07737581299462909,
+  "oracolo, γ μ veri test": 0.18356206820566132,
+  "oracolo, γ μ veri E0": 148.64807033266717,
+  "solo rumore train": 0.07777831325563836,
+  "solo rumore test": 0.1975068633200422
+}

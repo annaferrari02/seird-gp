@@ -11,7 +11,7 @@ venv/
 
 # Dati e risultati: si rigenerano dal codice
 
-results/*
+
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !results/.gitkeep

@@ -1,0 +1,26 @@
+{
+  "scenario": "D",
+  "nome": "costante",
+  "formula vera": "β = c",
+  "terminali veri": [],
+  "finestra": [
+    "2020-09-01",
+    "2021-01-31"
+  ],
+  "sigma_giorni": 4.0,
+  "livello β (dati veri)": 0.09588314087078054,
+  "β_cost (baseline costante sui dati sintetici)": 0.09076764331468029,
+  "E0 vero": 150.0,
+  "seed rumore": 0,
+  "oracolo train": 0.14520765836976388,
+  "oracolo test": 0.6524261241173267,
+  "oracolo E0": 102.97860633835097,
+  "oracolo, γ μ veri congelati train": 0.08046823091361638,
+  "oracolo, γ μ veri congelati test": 1.1382434126545031,
+  "oracolo, γ μ veri congelati E0": 149.6232984328057,
+  "oracolo, γ μ veri train": 0.08046823091361638,
+  "oracolo, γ μ veri test": 0.1476896885693046,
+  "oracolo, γ μ veri E0": 149.6232984328057,
+  "solo rumore train": 0.08049883549527975,
+  "solo rumore test": 0.15119433491213874
+}
